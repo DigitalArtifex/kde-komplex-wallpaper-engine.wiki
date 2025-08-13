@@ -1,7 +1,7 @@
 ## Shader Pack Basics
 Komplex Wallpaper Packs are intended to be self contained packages that contain the images, shaders, videos or other channel data they are supposed to use. They use a simple JSON file to describe how the channel data connects to each other and back to the main shader. Let's take a look at the example provided in `tools/src/deadly_halftones`, which is a [ShaderToy entry](https://www.shadertoy.com/view/MddcRr) by Julien Vergnaud that has been converted for use with Komplex.
 
-## Meta Data
+## Metadata
 The metadata tells the engine (and the end-user*) who created the shader pack, what version it is and gives a short description. 
 
 | Attribute | Description |
@@ -60,6 +60,7 @@ Shader channels are the data buffers that are sent to another shader or the main
 | `channel1` | JSON channel object describing the channel's second buffer type and source |
 | `channel2` | JSON channel object describing the channel's third buffer type and source |
 | `channel3` | JSON channel object describing the channel's final buffer type and source |
+| `invert` | Boolean for vertically inverting the channel buffer
 | `mouse_scale` | The scale at which mouse movements are sent to the shader. A lower number means a slower reaction to mouse positioning. |
 | `resolution_x` | The resolution (width) to render the channel at. Leave blank to use screen width |
 | `resolution_y` | The resolution (height) to render the channel at. Leave blank to use screen height |
