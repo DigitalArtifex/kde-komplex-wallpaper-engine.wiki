@@ -60,6 +60,7 @@ Shader channels are the data buffers that are sent to another shader or the main
 | `channel1` | JSON channel object describing the channel's second buffer type and source |
 | `channel2` | JSON channel object describing the channel's third buffer type and source |
 | `channel3` | JSON channel object describing the channel's final buffer type and source |
+| `frameBufferChannel` | Integer (0-3) of the channel to pass the recursive frame buffer to |
 | `invert` | Boolean for vertically inverting the channel buffer
 | `mouse_scale` | The scale at which mouse movements are sent to the shader. A lower number means a slower reaction to mouse positioning. |
 | `resolution_x` | The resolution (width) to render the channel at. Leave blank to use screen width |
