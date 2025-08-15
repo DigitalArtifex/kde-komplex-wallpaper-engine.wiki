@@ -70,6 +70,9 @@ The example for `deadly_halftones` looks like this. The audio channel has been o
     }
 }
 ```
+> [!IMPORTANT]
+> Some shader buffers may list themselves as a dependency. This is called a recursive dependency or a recursive frame buffer. In order to accomplish this, you would set the channel property `frameBufferChannel` to the respective channel number (0-3) that the recursion takes place. For example, a shader's `Buffer A` may list `Buffer A` as the `iChannel1` source. In this case, you would set `frameBufferChannel` to `1`
+
 ## Compiling
 
 Once you have converted the ShaderToy entry into a source package, it will need to be compiled for use with Qt6. A tool has been provided to make this easier and should be downloaded. You will also need the `qsb` program supplied by Qt. QSB can be obtained from either the `Qt Maintenance Tool` or through your distribution's repo package that supplies the Qt Shader Tools. The script assumes it is located at `/usr/lib/qt6/bin/qsb` but can be changed with the `-q` flag of `ShaderToyProcessor.py`
