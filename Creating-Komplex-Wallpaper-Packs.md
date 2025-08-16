@@ -45,28 +45,317 @@ Shader channels are the data buffers that are sent to another shader or the main
 | `$/` | Denotes the path is relative to Komplex's default data.
 
 ### Type Values
-| Type | Value |
-| :---- | :---- |
-| Image | 0 |
-| Video | 1 |
-| Shader | 2 |
-| CubeMap | 3 |
-| Audio | 4 |
+<table>
+<th>
+  Type
+</th>
+<th width=200>
+  Value
+</th>
+
+<!-- IMAGE -->
+<tr>
+<td>
+
+  `Image`
+
+</td>
+<td>
+
+```_js 
+0 
+```
+
+</td>
+</tr>
+
+<!-- VIDEO -->
+<tr>
+<td>
+
+  `Video`
+
+</td>
+<td>
+
+```_js 
+1
+```
+
+</td>
+</tr>
+
+<!-- SHADER -->
+<tr>
+<td>
+
+  `Shader`
+
+</td>
+<td>
+
+```_js 
+2
+```
+
+</td>
+</tr>
+
+<!-- CUBEMAPS -->
+<tr>
+<td>
+
+  `Cubemap`
+
+</td>
+<td>
+
+```_js 
+3
+```
+
+</td>
+</tr>
+
+<!-- AUDIO -->
+<tr>
+<td>
+
+  `Audio`
+
+</td>
+<td>
+
+```_js 
+4
+```
+
+</td>
+</tr>
+</table>
 
 ### Optional Attributes
-| Attribute | Description |
-| :---- | :---- |
-| `channel0` | JSON channel object describing the channel's first buffer type and source |
-| `channel1` | JSON channel object describing the channel's second buffer type and source |
-| `channel2` | JSON channel object describing the channel's third buffer type and source |
-| `channel3` | JSON channel object describing the channel's final buffer type and source |
-| `frameBufferChannel` | Integer (0-3) of the channel to pass the recursive frame buffer to |
-| `invert` | Boolean for vertically inverting the channel buffer
-| `mouse_scale` | The scale at which mouse movements are sent to the shader. A lower number means a slower reaction to mouse positioning. |
-| `resolution_x` | The resolution (width) to render the channel at. Leave blank to use screen width |
-| `resolution_y` | The resolution (height) to render the channel at. Leave blank to use screen height |
-| `resolution_scale` | The scale to use when calculating render resolution |
-| `time_scale` | The speed of the shader, relative to the main shader speed |
+<table>
+<th>
+  Attribute
+</th>
+<th>
+  Description
+</th>
+<th width=200>
+  Default
+</th>
+
+<!-- CHANNEL0 -->
+<tr>
+<td>
+
+  `channel0`
+
+</td>
+<td>
+JSON channel object describing the channel's first buffer type and source
+</td>
+<td>
+
+```_js 
+undefined 
+```
+
+</td>
+</tr>
+
+<!-- CHANNEL1 -->
+<tr>
+<td>
+
+  `channel1`
+
+</td>
+<td>
+JSON channel object describing the channel's first buffer type and source
+</td>
+<td>
+
+```_js 
+undefined 
+```
+
+</td>
+</tr>
+
+<!-- CHANNEL2 -->
+<tr>
+<td>
+
+  `channel2`
+
+</td>
+<td>
+JSON channel object describing the channel's first buffer type and source
+</td>
+<td>
+
+```_js 
+undefined 
+```
+
+</td>
+</tr>
+
+<!-- CHANNEL3 -->
+<tr>
+<td>
+
+  `channel3`
+
+</td>
+<td>
+JSON channel object describing the channel's first buffer type and source
+</td>
+<td>
+
+```_js 
+undefined 
+```
+
+</td>
+</tr>
+
+<!-- FRAMEBUFFER -->
+<tr>
+<td>
+
+  `frame_buffer_channel`
+
+</td>
+<td>
+Integer (0-3) of the channel to pass the recursive frame buffer to
+</td>
+<td>
+
+```_js 
+-1 
+```
+
+</td>
+</tr>
+
+<!-- INVERT -->
+<tr>
+<td>
+
+  `invert`
+
+</td>
+<td>
+Boolean for vertically inverting the channel buffer
+</td>
+<td>
+
+```_js 
+false
+```
+
+</td>
+</tr>
+
+<!-- INVERT -->
+<tr>
+<td>
+
+  `mouse_scale`
+
+</td>
+<td>
+The scale at which mouse movements are sent to the shader. A lower number means a slower reaction to mouse positioning.
+</td>
+<td>
+
+```_js 
+1.0
+```
+
+</td>
+</tr>
+
+<!-- RESOLUTIONX -->
+<tr>
+<td>
+
+  `resolution_x`
+
+</td>
+<td>
+The resolution (width) to render the channel at.
+</td>
+<td>
+
+```_js 
+Screen.width
+```
+
+</td>
+</tr>
+
+<!-- RESOLUTIONY -->
+<tr>
+<td>
+
+  `resolution_y`
+
+</td>
+<td>
+The resolution (width) to render the channel at.
+</td>
+<td>
+
+```_js 
+Screen.height
+```
+
+</td>
+</tr>
+
+<!-- RESOLUTIONSCALE -->
+<tr>
+<td>
+
+  `resolution_scale`
+
+</td>
+<td>
+The resolution (width) to render the channel at.
+</td>
+<td>
+
+```_js 
+1.0
+```
+
+</td>
+</tr>
+
+<!-- RESOLUTIONSCALE -->
+<tr>
+<td>
+
+  `time_scale`
+
+</td>
+<td>
+The speed of the shader, relative to the main shader speed
+</td>
+<td>
+
+```_js 
+1.0
+```
+
+</td>
+</tr>
+
+</table>
 
 #### Example from `tools/src/deadly_halftones/pack.json`
 ```json 
