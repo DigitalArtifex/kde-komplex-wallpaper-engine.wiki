@@ -1,5 +1,5 @@
 ## Shader Pack Basics
-Komplex Wallpaper Packs are intended to be self contained packages that contain the images, shaders, videos or other channel data they are supposed to use. They use a simple JSON file to describe how the channel data connects to each other and back to the main shader. Let's take a look at the example provided in `tools/src/deadly_halftones`, which is a [ShaderToy entry](https://www.shadertoy.com/view/MddcRr) by Julien Vergnaud that has been converted for use with Komplex.
+Komplex Wallpaper Packs are intended to be self contained packages that contain the images, shaders, videos or other channel data they are supposed to use. They use a simple JSON file to describe how the channel data connects to each other and back to the main shader. Let's take a look at the example provided in `tools/packsrc/deadly_halftones`, which is a [ShaderToy entry](https://www.shadertoy.com/view/MddcRr) by Julien Vergnaud that has been converted for use with Komplex.
 
 ## Metadata
 The metadata tells the engine (and the end-user*) who created the shader pack, what version it is and gives a short description. 
@@ -16,7 +16,7 @@ The metadata tells the engine (and the end-user*) who created the shader pack, w
 | `speed` | The speed of the main shader, relative to the user's settings
 | `version` | The version of the shader pack (for future use) |
 
-#### Example from `tools/src/deadly_halftones/pack.json`
+#### Example
 ```json 
 {
     "author": "Julien Vergnaud @duvengar-2018",
@@ -357,7 +357,7 @@ The speed of the shader, relative to the main shader speed
 
 </table>
 
-#### Example from `tools/src/deadly_halftones/pack.json`
+#### Example
 ```json 
     "channel0":
     {
