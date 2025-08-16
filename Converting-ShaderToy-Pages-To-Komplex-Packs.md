@@ -71,7 +71,7 @@ The example for `deadly_halftones` looks like this. The audio channel has been o
 }
 ```
 > [!IMPORTANT]
-> Some shader buffers may list themselves as a dependency. This is called a recursive dependency or a recursive frame buffer. In order to accomplish this, you would set the channel property `frameBufferChannel` to the respective channel number (0-3) that the recursion takes place. For example, a shader's `Buffer A` may list `Buffer A` as the `iChannel1` source. In this case, you would set `frameBufferChannel` to `1`
+> Some shader buffers may list themselves as a dependency. This is called a recursive dependency or a recursive frame buffer. In order to accomplish this, you would set the channel property `frame_buffer_channel` to the respective channel number (0-3) that the recursion takes place. For example, a shader's `Buffer A` may list `Buffer A` as the `iChannel1` source. In this case, you would set `frameBufferChannel` to `1`
 
 ## Compiling
 
