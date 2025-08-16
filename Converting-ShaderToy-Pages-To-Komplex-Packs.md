@@ -1,7 +1,7 @@
 ## ShaderToy Overview
 <img alt="Screenshot_20250812_212205" src="https://github.com/user-attachments/assets/484f48b3-1f46-4d57-a5aa-2b51a81b5d0d" />
 
-[ShaderToy](http://www.shadertoy.com) is a wonderful site that gives people a sandbox to create, share and view all types of shaders from the simple to the complex. This Wiki Page teaches you how to convert one of these entries into a wallpaper package for the Komplex Engine. We will be using [dealy_halftones](https://www.shadertoy.com/view/MddcRr) as an example.
+[ShaderToy](http://www.shadertoy.com) is a wonderful site that gives people a sandbox to create, share and view all types of shaders from the simple to the complex. This Wiki Page teaches you how to convert one of these entries into a wallpaper package for the Komplex Engine. We will be using [deadly_halftones](https://www.shadertoy.com/view/MddcRr) as an example.
 
 Start by creating a new folder with the name of the shader pack and create an empty `pack.json` file we will be filling out later.
 ```console
