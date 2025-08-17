@@ -384,3 +384,48 @@ The speed of the shader, relative to the main shader speed
     }
 }
 ```
+
+## Main Channel Buffers
+Channel buffers work almost the same as channels except with 3 key differences:
+1) They can only be applied to the main channel
+2) They can be referenced as the channel input of other channels and buffers
+3) The type is assumed to be a shader, so it is not required to list it unless you are using another channel type
+
+Like root channels, the channel buffers are limited to 4 instances - `bufferA`, `bufferB`, `bufferC` and `bufferD`. If you would like to reference them as the input of another channel, you would set the appropriate channel input to a string of the buffer's name, surrounded by `{}`
+
+#### Example
+```json
+{
+    "author": "XorDev",
+    "name": "Speak [470]",
+    "version": "1.0.0",
+    "description": "",
+    "license": "CC BY-NC-SA 3.0",
+    "engine": "shadertoy",
+    "id": "4tByz3",
+    "tags": [
+        "reactive",
+        "color",
+        "space",
+        "glow",
+        "golf"
+    ],
+
+    "source": "./shaders/Image.frag.qsb",
+    "speed": 1,
+
+    "bufferA":
+    {
+        "source": "./shaders/Buffer A.frag.qsb",
+        "frame_buffer_channel": 0,
+
+        "channel1":
+        {
+            "type": 4,
+            "invert": false
+        }
+    },
+
+    "channel0": "{bufferA}"
+}
+```
