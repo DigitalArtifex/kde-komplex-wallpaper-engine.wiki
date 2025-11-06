@@ -530,10 +530,10 @@ Texture wrapping mode
 </tr>
 </table>
 
-### Texture Mirroring Values
+### Texture Repeat Values
 <table>
 <th>
-  Mirroring
+  Repeat Method
 </th>
 <th width=200>
   Value
@@ -555,7 +555,7 @@ Texture wrapping mode
 </td>
 </tr>
 
-<!-- MirrorVertically -->
+<!-- RepeatVertically -->
 <tr>
 <td>
 
