@@ -154,7 +154,7 @@ Shader channels are the data buffers that are sent to another shader or the main
 
 </td>
 <td>
-JSON channel object describing the channel's first buffer type and source
+JSON channel object describing the channel's first input type and source
 </td>
 <td>
 
@@ -173,7 +173,7 @@ undefined
 
 </td>
 <td>
-JSON channel object describing the channel's first buffer type and source
+JSON channel object describing the channel's second input type and source
 </td>
 <td>
 
@@ -192,7 +192,7 @@ undefined
 
 </td>
 <td>
-JSON channel object describing the channel's first buffer type and source
+JSON channel object describing the channel's third input type and source
 </td>
 <td>
 
@@ -211,7 +211,7 @@ undefined
 
 </td>
 <td>
-JSON channel object describing the channel's first buffer type and source
+JSON channel object describing the channel's fourth input type and source
 </td>
 <td>
 
@@ -236,6 +236,25 @@ Integer (0-3) of the channel to pass the recursive frame buffer to
 
 ```_js 
 -1 
+```
+
+</td>
+</tr>
+
+<!-- TEXTUREMIRRORING -->
+<tr>
+<td>
+
+  `format`
+
+</td>
+<td>
+Format of the texture/sampler
+</td>
+<td>
+
+```_js 
+"RGB8A"
 ```
 
 </td>
@@ -336,7 +355,7 @@ The resolution (width) to render the channel at.
 </td>
 </tr>
 
-<!-- RESOLUTIONSCALE -->
+<!-- TIMESCALE -->
 <tr>
 <td>
 
@@ -355,6 +374,234 @@ The speed of the shader, relative to the main shader speed
 </td>
 </tr>
 
+<!-- TEXTUREMIRRORING -->
+<tr>
+<td>
+
+  `texture_mirroring`
+
+</td>
+<td>
+How the generated OpenGL texture should be mirrored.
+</td>
+<td>
+
+```_js 
+"MirrorVertically"
+```
+
+</td>
+</tr>
+
+<!-- WRAPMODE -->
+<tr>
+<td>
+
+  `wrap_mode`
+
+</td>
+<td>
+Texture wrapping mode
+</td>
+<td>
+
+```_js 
+"Repeat"
+```
+
+</td>
+</tr>
+
+</table>
+
+### Format Values
+<table>
+<th>
+  Format
+</th>
+<th width=200>
+  Value
+</th>
+
+<!-- RGB8A -->
+<tr>
+<td>
+
+  `RGB8A`
+
+</td>
+<td>
+
+```_js 
+"RGB8A"
+```
+
+</td>
+</tr>
+
+<!-- RGBA16F -->
+<tr>
+<td>
+
+  `RGBA16F`
+
+</td>
+<td>
+
+```_js 
+"RGBA16F"
+```
+
+</td>
+</tr>
+
+<!-- RGBA32F -->
+<tr>
+<td>
+
+  `RGBA32F`
+
+</td>
+<td>
+
+```_js 
+"RGBA32F"
+```
+
+</td>
+</tr>
+</table>
+
+### Texture Mirroring Values
+<table>
+<th>
+  Mirroring
+</th>
+<th width=200>
+  Value
+</th>
+
+<!-- MirrorVertically -->
+<tr>
+<td>
+
+  `Mirror Vertically`
+
+</td>
+<td>
+
+```_js 
+"MirrorVertically"
+```
+
+</td>
+</tr>
+
+<!-- MirrorHorizontally -->
+<tr>
+<td>
+
+  `Mirror Horizontally`
+
+</td>
+<td>
+
+```_js 
+"MirrorHorizontally"
+```
+
+</td>
+</tr>
+
+<!-- NoMirroring -->
+<tr>
+<td>
+
+  `No Mirroring`
+
+</td>
+<td>
+
+```_js 
+"NoMirroring"
+```
+
+</td>
+</tr>
+</table>
+
+### Texture Mirroring Values
+<table>
+<th>
+  Mirroring
+</th>
+<th width=200>
+  Value
+</th>
+
+<!-- ClampToEdge -->
+<tr>
+<td>
+
+  `Clamp Vertically & Horizontally`
+
+</td>
+<td>
+
+```_js 
+"ClampToEdge"
+```
+
+</td>
+</tr>
+
+<!-- MirrorVertically -->
+<tr>
+<td>
+
+  `Repeat Vertically, Clamp Horizontally`
+
+</td>
+<td>
+
+```_js 
+"RepeatVertically"
+```
+
+</td>
+</tr>
+
+<!-- RepeatHorizontally -->
+<tr>
+<td>
+
+  `Repeat Horizontally, Clamp Vertically`
+
+</td>
+<td>
+
+```_js 
+"RepeatHorizontally"
+```
+
+</td>
+</tr>
+
+<!-- Repeat -->
+<tr>
+<td>
+
+  `Repeat vertically & horizontally`
+
+</td>
+<td>
+
+```_js 
+"Repeat"
+```
+
+</td>
+</tr>
 </table>
 
 #### Example
